@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barbearia Bigode Grosso - Barbearia de Cuiudo</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- ========== HEADER / NAVEGAÇÃO ========== -->
+    <header id="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <i class="fas fa-scissors"></i>
+                Bigode <span>Grosso</span>
+            </a>
+            <nav id="navbar">
+                <ul>
+                    <li><a href="#home">Início</a></li>
+                    <li><a href="#servicos">Serviços</a></li>
+                    <li><a href="#equipe">Equipe</a></li>
+                    <li><a href="#agendamento">Agendamento</a></li>
+                    <li><a href="#localizacao">Localização</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+        <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <p class="hero-subtitle">Bem-vindo à</p>
+            <h1>Barbearia <span>Bigode  Grosso</span></h1>
+            <p class="hero-text">Estilo, tradição e modernidade em cada corte. 
+               Sua melhor versão começa aqui.</p>
+            <div class="hero-buttons">
+                <a href="#agendamento" class="btn btn-primary">
+                    <i class="fas fa-calendar-check"></i> Agendar Agora
+                </a>
+                <a href="#servicos" class="btn btn-outline">
+                    <i class="fas fa-cut"></i> Nossos Serviços
+                </a>
+            </div>
+        </div>
+        <div class="scroll-down">
+            <a href="#servicos"><i class="fas fa-chevron-down"></i></a>
+        </div>
+    </section>
+
+    <!-- ========== SOBRE / INFO ========== -->
+    <section class="about-info">
+        <div class="container about-grid">
+            <div class="info-card">
+                <i class="fas fa-clock"></i>
+                <h3>Horário</h3>
+                <p>Seg - Sex: 8h às 21h<br>Sáb: 8h às 22h<br>Dom: 9h ás 12h</p>
+            </div>
+            <div class="info-card">
+                <i class="fas fa-map-marker-alt"></i>
+                <h3>Endereço</h3>
+                <p>SH Ponte de Terra - Pte. Alta Norte <br> Gama - Brasilia, DF</p>
+            </div>
+            <div class="info-card">
+                <i class="fas fa-phone-alt"></i>
+                <h3>Telefone</h3>
+                <p>(61) 99999-8888<br>(61) 3333-4444</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SERVIÇOS ========== -->
+    <section id="servicos" class="services">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-subtitle">O que oferecemos</p>
+                <h2 class="section-title">Nossos <span>Serviços</span></h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="services-grid">
+                <!-- Serviço 1 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-cut"></i>
+                    </div>
+                    <h3>Corte Masculino</h3>
+                    <p>Corte moderno ou clássico com acabamento perfeito e lavagem inclusa.</p>
+                    <div class="service-price">
+                        <span class="price">R$ 45,00</span>
+                        <span class="duration"><i class="far fa-clock"></i> 40 min</span>
+                    </div>
+                    <button class="btn btn-sm btn-agendar" data-servico="Corte Masculino">
+                        Agendar
+                    </button>
+                </div>
+                <!-- Serviço 2 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-razor"></i>
+                    </div>
+                    <h3>Barba Completa</h3>
+                    <p>Barba feita com navalha, toalha quente e produtos premium.</p>
+                    <div class="service-price">
+                        <span class="price">R$ 35,00</span>
+                        <span class="duration"><i class="far fa-clock"></i> 30 min</span>
+                    </div>
+                    <button class="btn btn-sm btn-agendar" data-servico="Barba Completa">
+                        Agendar
+                    </button>
+                </div>
+                <!-- Serviço 3 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-crown"></i>
+                    </div>
+                    <h3>Corte + Barba</h3>
+                    <p>Combo completo de corte e barba com tratamento especial.</p>
+                    <div class="service-price">
+                        <span class="price">R$ 70,00</span>
+                        <span class="duration"><i class="far fa-clock"></i> 60 min</span>
+                    </div>
+                    <button class="btn btn-sm btn-agendar" data-servico="Corte + Barba">
+                        Agendar
+                    </button>
+                </div>
+                <!-- Serviço 4 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3>Pigmentação</h3>
+                    <p>Pigmentação capilar e de barba para um visual mais preenchido.</p>
+                    <div class="service-price">
+                        <span class="price">R$ 55,00</span>
+                        <span class="duration"><i class="far fa-clock"></i> 45 min</span>
+                    </div>
+                    <button class="btn btn-sm btn-agendar" data-servico="Pigmentação">
+                        Agendar
+                    </button>
+                </div>
+                <!-- Serviço 5 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-spa"></i>
+                    </div>
+                    <h3>Tratamento Capilar</h3>
+                    <p>Hidratação profunda e tratamento para cabelos saudáveis.</p>
+                    <div class="service-price">
+                        <span class="price">R$ 60,00</span>
+                        <span class="duration"><i class="far fa-clock"></i> 50 min</span>
+                    </div>
+                    <button class="btn btn-sm btn-agendar" data-servico="Tratamento Capilar">
+                        Agendar
+                    </button>
+                </div>
+                <!-- Serviço 6 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-child"></i>
+                    </div>
+                    <h3>Corte Infantil</h3>
+                    <p>Corte especial para os pequenos com muita paciência e diversão.</p>
+                    <div class="service-price">
+                        <span class="price">R$ 35,00</span>
+                        <span class="duration"><i class="far fa-clock"></i> 30 min</span>
+                    </div>
+                    <button class="btn btn-sm btn-agendar" data-servico="Corte Infantil">
+                        Agendar
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ========== EQUIPE ========== -->
+    <section id="equipe" class="team">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-subtitle">Conheça nossos</p>
+                <h2 class="section-title">Profissionais <span>Especializados</span></h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="team-grid">
+                <!-- Barbeiro 1 -->
+                <div class="team-card">
+                    <div class="team-image">
+                        <img src="foto barbeiro dudu.jpg" alt="Barbeiro Eduardo" class="barber-img">
+                        <div class="team-placeholder">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                        <div class="team-overlay">
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>Eduardo (DUDU)</h3>
+                        <p class="role">Barbeiro Sênior</p>
+                        <p class="team-desc">15 anos de experiência. Expert em cortes modernos e design de sobrancelha.</p>
+                        <div class="team-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>4.9</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Barbeiro 2 -->
+                <div class="team-card">
+                    <div class="team-image">
+                        <img src="galego of.jpg" alt="Barbeiro Eduardo" class="barber-img">
+                        <div class="team-placeholder">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                        <div class="team-overlay">
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>Rafael Oliveira(Galego)</h3>
+                        <p class="role">Barbeiro Sênior</p>
+                        <p class="team-desc">10 anos de experiência. Especialista em barba e pigmentação.</p>
+                        <div class="team-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>4.8</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Barbeiro 3 -->
+                <div class="team-card">
+                    <div class="team-image">
+                        <img src="chiquinho.jpg" alt="Barbeiro Eduardo" class="barber-img">
+                        <div class="team-placeholder">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                        <div class="team-overlay">
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>Francisco (Chiquinho)</h3>
+                        <p class="role">Barbeiro Especialista</p>
+                        <p class="team-desc">34 anos de experiência. Especialista em cortes clássicos e degradê.</p>
+                        <div class="team-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>5.0</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Barbeiro 4 -->
+                <div class="team-card">
+                    <div class="team-image">
+                        <img src="pitbull.jpg" alt="Barbeiro Eduardo" class="barber-img">
+                        <div class="team-placeholder">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                        <div class="team-overlay">
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>André Santos (Pitbull)</h3>
+                        <p class="role">Barbeiro Jr.</p>
+                        <p class="team-desc">5 anos de experiência. Especialista em cortes infantis e tratamentos.</p>
+                        <div class="team-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span>4.5</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!------- AGENDAMENTO ONLINE ------->
+   <!-- ========== AGENDAMENTO ONLINE ========== -->
+    <section id="agendamento" class="scheduling">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-subtitle">Reserve seu horário</p>
+                <h2 class="section-title">Agendamento <span>Online</span></h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="scheduling-wrapper">
+                <form id="bookingForm" class="booking-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="booking-name">
+                                <i class="fas fa-user"></i> Nome Completo
+                            </label>
+                            <input type="text" id="booking-name" placeholder="Seu nome completo" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="booking-phone">
+                                <i class="fas fa-phone"></i> Telefone / WhatsApp
+                            </label>
+                            <input type="tel" id="booking-phone" placeholder="(11) 99999-9999" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="booking-email">
+                                <i class="fas fa-envelope"></i> E-mail
+                            </label>
+                            <input type="email" id="booking-email" placeholder="seu@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="booking-service">
+                                <i class="fas fa-cut"></i> Serviço
+                            </label>
+                            <select id="booking-service" required>
+                                <option value="">Selecione um serviço</option>
+                                <option value="Corte Masculino - R$ 45,00">Corte Masculino - R$ 45,00</option>
+                                <option value="Barba Completa - R$ 35,00">Barba Completa - R$ 35,00</option>
+                                <option value="Corte + Barba - R$ 70,00">Corte + Barba - R$ 70,00</option>
+                                <option value="Pigmentação - R$ 55,00">Pigmentação - R$ 55,00</option>
+                                <option value="Tratamento Capilar - R$ 60,00">Tratamento Capilar - R$ 60,00</option>
+                                <option value="Corte Infantil - R$ 35,00">Corte Infantil - R$ 35,00</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="booking-barber">
+                                <i class="fas fa-user-tie"></i> Barbeiro
+                            </label>
+                            <select id="booking-barber" required>
+                                <option value="">Selecione um barbeiro</option>
+                                <option value="Carlos Silva">Carlos Silva</option>
+                                <option value="Rafael Oliveira">Rafael Oliveira</option>
+                                <option value="Lucas Mendes">Lucas Mendes</option>
+                                <option value="André Santos">André Santos</option>
+                                <option value="Sem preferência">Sem preferência</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="booking-date">
+                                <i class="fas fa-calendar-alt"></i> Data
+                            </label>
+                            <input type="date" id="booking-date" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="booking-time">
+                                <i class="fas fa-clock"></i> Horário
+                            </label>
+                            <select id="booking-time" required>
+                                <option value="">Selecione um horário</option>
+                                <option value="09:00">09:00</option>
+                                <option value="09:40">09:40</option>
+                                <option value="10:20">10:20</option>
+                                <option value="11:00">11:00</option>
+                                <option value="11:40">11:40</option>
+                                <option value="13:00">13:00</option>
+                                <option value="13:40">13:40</option>
+                                <option value="14:20">14:20</option>
+                                <option value="15:00">15:00</option>
+                                <option value="15:40">15:40</option>
+                                <option value="16:20">16:20</option>
+                                <option value="17:00">17:00</option>
+                                <option value="17:40">17:40</option>
+                                <option value="18:20">18:20</option>
+                                <option value="19:00">19:00</option>
+                                <option value="19:40">19:40</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="booking-notes">
+                                <i class="fas fa-comment-dots"></i> Observações
+                            </label>
+                            <input type="text" id="booking-notes" placeholder="Alguma observação?">
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">
+                        <i class="fas fa-calendar-check"></i> Confirmar Agendamento
+                    </button>
+                </form>
+                <!-- Confirmação -->
+                <div id="bookingConfirmation" class="booking-confirmation hidden">
+                    <div class="confirmation-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h3>Agendamento Confirmado!</h3>
+                    <div id="confirmationDetails" class="confirmation-details"></div>
+                    <p class="confirmation-msg">
+                        Você receberá uma confirmação por WhatsApp em instantes.
+                    </p>
+                    <button class="btn btn-primary" id="newBookingBtn">
+                        Novo Agendamento
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section><!-- ========== LOCALIZAÇÃO ========== -->
+    <section id="localizacao" class="location">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-subtitle">Onde estamos</p>
+                <h2 class="section-title">Nossa <span>Localização</span></h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="location-wrapper">
+                <div class="location-info">
+                    <div class="location-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Endereço</h4>
+                            <p>SH Ponte de Terra - Pte. Alta Norte (Gama), Brasília - DF, 72427-010</p>
+                        </div>
+                    </div>
+                    <div class="location-item">
+                        <i class="fas fa-subway"></i>
+                        <div>
+                            <h4>Como Chegar</h4>
+                            <p>Terminal BRT-<br>Ônibus: Linhas 3212,3210,206.9</p>
+                        </div>
+                    </div>
+                    <div class="location-item">
+                        <i class="fas fa-parking"></i>
+                        <div>
+                            <h4>Estacionamento</h4>
+                            <p>Estacionamento do outro lado da rua<br></p>
+                        </div>
+                    </div>
+                    <a href="https://maps.app.goo.gl/e8TwpTxWaWqsp6yJA" target="_blank" class="btn btn-primary">
+                        <i class="fas fa-directions"></i> Abrir no Google Maps
+                    </a>
+                </div>
+                <div class="map-container">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.1976!2d-46.6432!3d-23.5432!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjPCsDMyJzM1LjUiUyA0NsKwMzgnMzUuNSJX!5e0!3m2!1spt-BR!2sbr!4v1234567890"
+                        height="100%" 
+                    width="100%"
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Localização Bigode Grosso">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+        <!------- CONTATO ------->
+   <!-- ========== CONTATO ========== -->
+    <section id="contato" class="scheduling">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-subtitle">Fale Conosco</p>
+                <h2 class="section-title">Entre em <span>Contato</span></h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="scheduling-wrapper">
+                <form id="bookingForm" class="booking-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="booking-name">
+                                <i class="fas fa-user"></i> Nome
+                            </label>
+                            <input type="text" id="booking-name" placeholder="Digite seu nome" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="booking-phone">
+                                <i class="fas fa-phone"></i> Telefone / WhatsApp
+                            </label>
+                            <input type="tel" id="booking-phone" placeholder="(11) 99999-9999" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="booking-email">
+                                <i class="fas fa-envelope"></i> E-mail
+                            </label>
+                            <input type="email" id="booking-email" placeholder="Digite seu e-mail" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="booking-notes">
+                                <i class="fas fa-comment-dots"></i> Observações
+                            </label>
+                            <input type="text" id="booking-notes" placeholder="Digite sua mensagem">
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">
+                        <i class="fas fa-paper-plane"></i> Enviar Mensagem
+                    </button>
+                </form>
+        </div>
+        <!-- ========== FOOTER ========== -->
+        <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <a href="#" class="footer-logo">
+                    <i class="fas fa-scissors"></i> BIGODE<span>GROSSO</span>
+                </a>
+                <p>Tradição e modernidade em cada corte. Sua melhor versão começa aqui no Bigode Grosso.</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Links Rápidos</h4>
+                <ul>
+                    <li><a href="#home">Início</a></li>
+                    <li><a href="#servicos">Serviços</a></li>
+                    <li><a href="#equipe">Equipe</a></li>
+                    <li><a href="#agendamento">Agendamento</a></li>
+                    <li><a href="#contato">Contato</a></li>
+
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Contato</h4>
+                <ul class="footer-contact">
+                    <li><i class="fas fa-phone"></i> (61) 99999-8888</li>
+                    <li><i class="fas fa-envelope"></i> contato@barberking.com</li>
+
+
+                    <li><i class="fas fa-map-marker-alt"></i>
+                        <span>Ponte Alta Norte, Avenida São Francisco<br> Gama, Brasília - DF</span>
+                    </li>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Redes Sociais</h4>
+                <div class="footer-social">
+                    <a href="https://www.instagram.com/"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.facebook.com/?locale=pt_BR"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.tiktok.com/pt-BR"><i class="fab fa-tiktok"></i></a>
+                    <a href="https://www.whatsapp.com/?lang=pt"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 BarberKing. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <a href="https://web.whatsapp.com/" class="whatsapp-float">
+        <i class="fab fa-whatsapp"></i>
+        <span class="whatsapp-tooltip">Fale Conosco!</span>
+    </a>
+
+    
